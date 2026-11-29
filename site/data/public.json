@@ -377,10 +377,10 @@
   "deepest_dip_r": 2.0,
   "flat": 0,
   "losses": 4,
-  "net_r": 0.94,
-  "trades": 9,
-  "win_rate": 55.6,
-  "wins": 5,
+  "net_r": -0.04,
+  "trades": 8,
+  "win_rate": 50.0,
+  "wins": 4,
   "worst_losing_streak": 2
  },
  "markets": {
@@ -581,5 +581,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-11-29T04:05:24Z"
+ "updated": "2026-11-29T13:30:55Z"
 }
