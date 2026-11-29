@@ -486,7 +486,58 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [],
+ "news": [
+  {
+   "currency": "JPY",
+   "label": "BOJ Gov Ueda Speaks",
+   "time": 1796000700
+  },
+  {
+   "currency": "CAD",
+   "label": "GDP m/m",
+   "time": 1796045400
+  },
+  {
+   "currency": "AUD",
+   "label": "RBA Gov Bullock Speaks",
+   "time": 1796112900
+  },
+  {
+   "currency": "AUD",
+   "label": "GDP q/q",
+   "time": 1796171400
+  },
+  {
+   "currency": "CHF",
+   "label": "CPI m/m",
+   "time": 1796196600
+  },
+  {
+   "currency": "CAD",
+   "label": "Employment Change",
+   "time": 1796391000
+  },
+  {
+   "currency": "CAD",
+   "label": "Unemployment Rate",
+   "time": 1796391000
+  },
+  {
+   "currency": "USD",
+   "label": "Average Hourly Earnings m/m",
+   "time": 1796391000
+  },
+  {
+   "currency": "USD",
+   "label": "Non-Farm Employment Change",
+   "time": 1796391000
+  },
+  {
+   "currency": "USD",
+   "label": "Unemployment Rate",
+   "time": 1796391000
+  }
+ ],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -581,5 +632,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-11-29T13:30:55Z"
+ "updated": "2026-11-29T13:50:30Z"
 }
