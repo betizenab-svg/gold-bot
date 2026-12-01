@@ -489,11 +489,6 @@
  "news": [
   {
    "currency": "AUD",
-   "label": "RBA Gov Bullock Speaks",
-   "time": 1796112900
-  },
-  {
-   "currency": "AUD",
    "label": "GDP q/q",
    "time": 1796171400
   },
@@ -636,5 +631,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-01T00:00:27Z"
+ "updated": "2026-12-01T09:15:26Z"
 }
