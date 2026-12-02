@@ -488,11 +488,6 @@
  ],
  "news": [
   {
-   "currency": "CHF",
-   "label": "CPI m/m",
-   "time": 1796196600
-  },
-  {
    "currency": "CAD",
    "label": "Employment Change",
    "time": 1796391000
@@ -626,5 +621,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-02T01:30:30Z"
+ "updated": "2026-12-02T08:30:21Z"
 }
