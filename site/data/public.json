@@ -488,11 +488,6 @@
  ],
  "news": [
   {
-   "currency": "AUD",
-   "label": "GDP q/q",
-   "time": 1796171400
-  },
-  {
    "currency": "CHF",
    "label": "CPI m/m",
    "time": 1796196600
@@ -631,5 +626,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-01T09:15:26Z"
+ "updated": "2026-12-02T01:30:30Z"
 }
