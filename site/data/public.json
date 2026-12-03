@@ -231,6 +231,10 @@
   [
    1795767600,
    16.65
+  ],
+  [
+   1796280000,
+   15.65
   ]
  ],
  "history": {
@@ -282,6 +286,15 @@
   }
  },
  "last10": [
+  {
+   "closed_at": 1796280000,
+   "code": "#GF81",
+   "direction": "SHORT",
+   "name": "Gold 4-hour system",
+   "result_r": -1.0,
+   "status": "CLOSED_SL",
+   "symbol": "XAUUSD_H4"
+  },
   {
    "closed_at": 1795767600,
    "code": "#GF80",
@@ -362,26 +375,17 @@
    "result_r": 0.98,
    "status": "CLOSED_TP2",
    "symbol": "XAUUSD_H4"
-  },
-  {
-   "closed_at": 1793333100,
-   "code": "#GF71",
-   "direction": "SHORT",
-   "name": "Gold 4-hour system",
-   "result_r": 0.99,
-   "status": "CLOSED_TP2",
-   "symbol": "XAUUSD_H4"
   }
  ],
  "last_30_days": {
-  "deepest_dip_r": 2.0,
+  "deepest_dip_r": 3.0,
   "flat": 0,
-  "losses": 4,
-  "net_r": -0.04,
-  "trades": 8,
-  "win_rate": 50.0,
+  "losses": 5,
+  "net_r": -1.04,
+  "trades": 9,
+  "win_rate": 44.4,
   "wins": 4,
-  "worst_losing_streak": 2
+  "worst_losing_streak": 3
  },
  "markets": {
   "BTCUSD": {
@@ -429,15 +433,15 @@
    "worst_losing_streak": 0
   },
   "XAUUSD_H4": {
-   "deepest_dip_r": 2.0,
+   "deepest_dip_r": 3.0,
    "flat": 0,
-   "losses": 5,
+   "losses": 6,
    "name": "Gold 4-hour system",
-   "net_r": 3.89,
-   "trades": 14,
-   "win_rate": 64.3,
+   "net_r": 2.89,
+   "trades": 15,
+   "win_rate": 60.0,
    "wins": 9,
-   "worst_losing_streak": 2
+   "worst_losing_streak": 3
   }
  },
  "months": [
@@ -484,6 +488,17 @@
    "win_rate": 50.0,
    "wins": 4,
    "worst_losing_streak": 2
+  },
+  {
+   "deepest_dip_r": 1.0,
+   "flat": 0,
+   "losses": 1,
+   "month": "2026-12",
+   "net_r": -1.0,
+   "trades": 1,
+   "win_rate": 0.0,
+   "wins": 0,
+   "worst_losing_streak": 1
   }
  ],
  "news": [
@@ -513,21 +528,7 @@
    "time": 1796391000
   }
  ],
- "open": [
-  {
-   "code": "#GF81",
-   "direction": "SHORT",
-   "entry": 3620.1,
-   "name": "Gold 4-hour system",
-   "order": "MARKET",
-   "status": "ACTIVE",
-   "stop": 3683.38,
-   "symbol": "XAUUSD_H4",
-   "time": 1796068800,
-   "tp1": 3557.42,
-   "tp2": 3557.42
-  }
- ],
+ "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
    "deepest_dip_r": 1.0,
@@ -550,14 +551,14 @@
    "worst_losing_streak": 1
   },
   "GOLD_PULLBACK": {
-   "deepest_dip_r": 1.01,
+   "deepest_dip_r": 2.01,
    "flat": 0,
-   "losses": 3,
-   "net_r": 0.96,
-   "trades": 7,
-   "win_rate": 57.1,
+   "losses": 4,
+   "net_r": -0.04,
+   "trades": 8,
+   "win_rate": 50.0,
    "wins": 4,
-   "worst_losing_streak": 1
+   "worst_losing_streak": 2
   },
   "H2_PULLBACK": {
    "deepest_dip_r": 2.0,
@@ -613,13 +614,13 @@
  "totals": {
   "deepest_dip_r": 7.25,
   "flat": 8,
-  "losses": 22,
-  "net_r": 16.65,
-  "net_r_after_costs": 14.31,
-  "trades": 58,
-  "win_rate": 48.3,
+  "losses": 23,
+  "net_r": 15.65,
+  "net_r_after_costs": 13.31,
+  "trades": 59,
+  "win_rate": 47.5,
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-02T08:30:21Z"
+ "updated": "2026-12-03T06:45:30Z"
 }
