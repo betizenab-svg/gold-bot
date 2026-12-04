@@ -501,33 +501,7 @@
    "worst_losing_streak": 1
   }
  ],
- "news": [
-  {
-   "currency": "CAD",
-   "label": "Employment Change",
-   "time": 1796391000
-  },
-  {
-   "currency": "CAD",
-   "label": "Unemployment Rate",
-   "time": 1796391000
-  },
-  {
-   "currency": "USD",
-   "label": "Average Hourly Earnings m/m",
-   "time": 1796391000
-  },
-  {
-   "currency": "USD",
-   "label": "Non-Farm Employment Change",
-   "time": 1796391000
-  },
-  {
-   "currency": "USD",
-   "label": "Unemployment Rate",
-   "time": 1796391000
-  }
- ],
+ "news": [],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -622,5 +596,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-04T06:00:19Z"
+ "updated": "2026-12-04T14:30:31Z"
 }
