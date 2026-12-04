@@ -380,10 +380,10 @@
  "last_30_days": {
   "deepest_dip_r": 3.0,
   "flat": 0,
-  "losses": 5,
-  "net_r": -1.04,
-  "trades": 9,
-  "win_rate": 44.4,
+  "losses": 4,
+  "net_r": -0.04,
+  "trades": 8,
+  "win_rate": 50.0,
   "wins": 4,
   "worst_losing_streak": 3
  },
@@ -622,5 +622,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-03T06:45:30Z"
+ "updated": "2026-12-04T06:00:19Z"
 }
