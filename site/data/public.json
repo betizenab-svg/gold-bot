@@ -501,7 +501,123 @@
    "worst_losing_streak": 1
   }
  ],
- "news": [],
+ "news": [
+  {
+   "currency": "EUR",
+   "label": "ECB President-Designate Hernandez de Cos Speaks",
+   "time": 1796650200
+  },
+  {
+   "currency": "AUD",
+   "label": "Cash Rate",
+   "time": 1796700600
+  },
+  {
+   "currency": "AUD",
+   "label": "RBA Rate Statement",
+   "time": 1796700600
+  },
+  {
+   "currency": "AUD",
+   "label": "RBA Press Conference",
+   "time": 1796704200
+  },
+  {
+   "currency": "NZD",
+   "label": "Official Cash Rate",
+   "time": 1796778000
+  },
+  {
+   "currency": "NZD",
+   "label": "RBNZ Monetary Policy Statement",
+   "time": 1796778000
+  },
+  {
+   "currency": "NZD",
+   "label": "RBNZ Rate Statement",
+   "time": 1796778000
+  },
+  {
+   "currency": "NZD",
+   "label": "RBNZ Press Conference",
+   "time": 1796781600
+  },
+  {
+   "currency": "CAD",
+   "label": "BOC Rate Statement",
+   "time": 1796827500
+  },
+  {
+   "currency": "CAD",
+   "label": "Overnight Rate",
+   "time": 1796827500
+  },
+  {
+   "currency": "CAD",
+   "label": "BOC Press Conference",
+   "time": 1796830200
+  },
+  {
+   "currency": "USD",
+   "label": "Federal Funds Rate",
+   "time": 1796842800
+  },
+  {
+   "currency": "USD",
+   "label": "FOMC Economic Projections",
+   "time": 1796842800
+  },
+  {
+   "currency": "USD",
+   "label": "FOMC Statement",
+   "time": 1796842800
+  },
+  {
+   "currency": "USD",
+   "label": "FOMC Press Conference",
+   "time": 1796844600
+  },
+  {
+   "currency": "CHF",
+   "label": "SNB Monetary Policy Assessment",
+   "time": 1796891400
+  },
+  {
+   "currency": "CHF",
+   "label": "SNB Policy Rate",
+   "time": 1796891400
+  },
+  {
+   "currency": "CHF",
+   "label": "SNB Press Conference",
+   "time": 1796893200
+  },
+  {
+   "currency": "USD",
+   "label": "Core CPI m/m",
+   "time": 1796909400
+  },
+  {
+   "currency": "USD",
+   "label": "Core CPI y/y",
+   "time": 1796909400
+  },
+  {
+   "currency": "USD",
+   "label": "CPI m/m",
+   "time": 1796909400
+  },
+  {
+   "currency": "USD",
+   "label": "CPI y/y",
+   "time": 1796909400
+  },
+  {
+   "currency": "GBP",
+   "label": "GDP m/m",
+   "time": 1796972400
+  }
+ ],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -596,5 +712,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-05T15:50:21Z"
+ "updated": "2026-12-06T14:35:33Z"
 }
