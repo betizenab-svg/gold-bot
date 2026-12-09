@@ -504,21 +504,6 @@
  "news": [
   {
    "currency": "NZD",
-   "label": "Official Cash Rate",
-   "time": 1796778000
-  },
-  {
-   "currency": "NZD",
-   "label": "RBNZ Monetary Policy Statement",
-   "time": 1796778000
-  },
-  {
-   "currency": "NZD",
-   "label": "RBNZ Rate Statement",
-   "time": 1796778000
-  },
-  {
-   "currency": "NZD",
    "label": "RBNZ Press Conference",
    "time": 1796781600
   },
@@ -692,5 +677,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-08T14:05:17Z"
+ "updated": "2026-12-09T02:00:23Z"
 }
