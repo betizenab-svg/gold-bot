@@ -504,16 +504,6 @@
  "news": [
   {
    "currency": "CAD",
-   "label": "BOC Rate Statement",
-   "time": 1796827500
-  },
-  {
-   "currency": "CAD",
-   "label": "Overnight Rate",
-   "time": 1796827500
-  },
-  {
-   "currency": "CAD",
    "label": "BOC Press Conference",
    "time": 1796830200
   },
@@ -672,5 +662,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-09T03:00:36Z"
+ "updated": "2026-12-09T15:45:35Z"
 }
