@@ -504,21 +504,6 @@
  "news": [
   {
    "currency": "USD",
-   "label": "Federal Funds Rate",
-   "time": 1796842800
-  },
-  {
-   "currency": "USD",
-   "label": "FOMC Economic Projections",
-   "time": 1796842800
-  },
-  {
-   "currency": "USD",
-   "label": "FOMC Statement",
-   "time": 1796842800
-  },
-  {
-   "currency": "USD",
    "label": "FOMC Press Conference",
    "time": 1796844600
   },
@@ -657,5 +642,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-09T16:30:23Z"
+ "updated": "2026-12-09T20:00:41Z"
 }
