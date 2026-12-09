@@ -503,11 +503,6 @@
  ],
  "news": [
   {
-   "currency": "USD",
-   "label": "FOMC Press Conference",
-   "time": 1796844600
-  },
-  {
    "currency": "CHF",
    "label": "SNB Monetary Policy Assessment",
    "time": 1796891400
@@ -642,5 +637,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-09T20:00:41Z"
+ "updated": "2026-12-09T20:30:36Z"
 }
