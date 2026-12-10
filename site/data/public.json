@@ -507,26 +507,6 @@
  ],
  "news": [
   {
-   "currency": "USD",
-   "label": "Core CPI m/m",
-   "time": 1796909400
-  },
-  {
-   "currency": "USD",
-   "label": "Core CPI y/y",
-   "time": 1796909400
-  },
-  {
-   "currency": "USD",
-   "label": "CPI m/m",
-   "time": 1796909400
-  },
-  {
-   "currency": "USD",
-   "label": "CPI y/y",
-   "time": 1796909400
-  },
-  {
    "currency": "GBP",
    "label": "GDP m/m",
    "time": 1796972400
@@ -626,5 +606,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-10T10:00:24Z"
+ "updated": "2026-12-10T14:30:20Z"
 }
