@@ -505,13 +505,7 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [
-  {
-   "currency": "GBP",
-   "label": "GDP m/m",
-   "time": 1796972400
-  }
- ],
+ "news": [],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -606,5 +600,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-10T14:30:20Z"
+ "updated": "2026-12-11T08:00:32Z"
 }
