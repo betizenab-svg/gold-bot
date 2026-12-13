@@ -505,7 +505,113 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [],
+ "news": [
+  {
+   "currency": "CAD",
+   "label": "CPI m/m",
+   "time": 1797255000
+  },
+  {
+   "currency": "CAD",
+   "label": "Median CPI y/y",
+   "time": 1797255000
+  },
+  {
+   "currency": "CAD",
+   "label": "Trimmed CPI y/y",
+   "time": 1797255000
+  },
+  {
+   "currency": "GBP",
+   "label": "Unemployment Rate",
+   "time": 1797318000
+  },
+  {
+   "currency": "USD",
+   "label": "Core PPI m/m",
+   "time": 1797341400
+  },
+  {
+   "currency": "USD",
+   "label": "PPI m/m",
+   "time": 1797341400
+  },
+  {
+   "currency": "GBP",
+   "label": "CPI y/y",
+   "time": 1797404400
+  },
+  {
+   "currency": "USD",
+   "label": "Core Retail Sales m/m",
+   "time": 1797427800
+  },
+  {
+   "currency": "USD",
+   "label": "Retail Sales m/m",
+   "time": 1797427800
+  },
+  {
+   "currency": "NZD",
+   "label": "GDP q/q",
+   "time": 1797457500
+  },
+  {
+   "currency": "AUD",
+   "label": "Employment Change",
+   "time": 1797467400
+  },
+  {
+   "currency": "AUD",
+   "label": "Unemployment Rate",
+   "time": 1797467400
+  },
+  {
+   "currency": "GBP",
+   "label": "Monetary Policy Summary",
+   "time": 1797508800
+  },
+  {
+   "currency": "GBP",
+   "label": "MPC Official Bank Rate Votes",
+   "time": 1797508800
+  },
+  {
+   "currency": "GBP",
+   "label": "Official Bank Rate",
+   "time": 1797508800
+  },
+  {
+   "currency": "EUR",
+   "label": "Main Refinancing Rate",
+   "time": 1797513300
+  },
+  {
+   "currency": "EUR",
+   "label": "Monetary Policy Statement",
+   "time": 1797513300
+  },
+  {
+   "currency": "EUR",
+   "label": "ECB Press Conference",
+   "time": 1797515100
+  },
+  {
+   "currency": "JPY",
+   "label": "BOJ Policy Rate",
+   "time": 1797564600
+  },
+  {
+   "currency": "JPY",
+   "label": "Monetary Policy Statement",
+   "time": 1797564600
+  },
+  {
+   "currency": "JPY",
+   "label": "BOJ Press Conference",
+   "time": 1797575400
+  }
+ ],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -600,5 +706,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-12T07:10:27Z"
+ "updated": "2026-12-13T15:15:21Z"
 }
