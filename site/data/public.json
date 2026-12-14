@@ -507,21 +507,6 @@
  ],
  "news": [
   {
-   "currency": "CAD",
-   "label": "CPI m/m",
-   "time": 1797255000
-  },
-  {
-   "currency": "CAD",
-   "label": "Median CPI y/y",
-   "time": 1797255000
-  },
-  {
-   "currency": "CAD",
-   "label": "Trimmed CPI y/y",
-   "time": 1797255000
-  },
-  {
    "currency": "GBP",
    "label": "Unemployment Rate",
    "time": 1797318000
@@ -706,5 +691,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-13T15:15:21Z"
+ "updated": "2026-12-14T14:30:27Z"
 }
