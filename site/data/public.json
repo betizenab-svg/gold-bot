@@ -507,16 +507,6 @@
  ],
  "news": [
   {
-   "currency": "USD",
-   "label": "Core PPI m/m",
-   "time": 1797341400
-  },
-  {
-   "currency": "USD",
-   "label": "PPI m/m",
-   "time": 1797341400
-  },
-  {
    "currency": "GBP",
    "label": "CPI y/y",
    "time": 1797404400
@@ -700,5 +690,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-15T12:00:34Z"
+ "updated": "2026-12-15T14:30:21Z"
 }
