@@ -592,7 +592,21 @@
    "time": 1797575400
   }
  ],
- "open": [],
+ "open": [
+  {
+   "code": "#GF83",
+   "direction": "SHORT",
+   "entry": 3697.31,
+   "name": "Gold 4-hour system",
+   "order": "MARKET",
+   "status": "ACTIVE",
+   "stop": 3764.41,
+   "symbol": "XAUUSD_H4",
+   "time": 1797321600,
+   "tp1": 3630.8,
+   "tp2": 3630.8
+  }
+ ],
  "strategies": {
   "ENGULFING_ZONE": {
    "deepest_dip_r": 1.0,
@@ -686,5 +700,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-15T08:00:24Z"
+ "updated": "2026-12-15T12:00:34Z"
 }
