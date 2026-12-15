@@ -507,11 +507,6 @@
  ],
  "news": [
   {
-   "currency": "GBP",
-   "label": "Unemployment Rate",
-   "time": 1797318000
-  },
-  {
    "currency": "USD",
    "label": "Core PPI m/m",
    "time": 1797341400
@@ -691,5 +686,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-14T14:30:27Z"
+ "updated": "2026-12-15T08:00:24Z"
 }
