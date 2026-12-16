@@ -511,11 +511,6 @@
  ],
  "news": [
   {
-   "currency": "NZD",
-   "label": "GDP q/q",
-   "time": 1797457500
-  },
-  {
    "currency": "AUD",
    "label": "Employment Change",
    "time": 1797467400
@@ -679,5 +674,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-16T16:00:37Z"
+ "updated": "2026-12-16T22:45:18Z"
 }
