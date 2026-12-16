@@ -507,11 +507,6 @@
  ],
  "news": [
   {
-   "currency": "GBP",
-   "label": "CPI y/y",
-   "time": 1797404400
-  },
-  {
    "currency": "USD",
    "label": "Core Retail Sales m/m",
    "time": 1797427800
@@ -690,5 +685,5 @@
   "wins": 28,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-15T14:30:21Z"
+ "updated": "2026-12-16T08:00:32Z"
 }
