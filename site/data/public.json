@@ -511,16 +511,6 @@
  ],
  "news": [
   {
-   "currency": "USD",
-   "label": "Core Retail Sales m/m",
-   "time": 1797427800
-  },
-  {
-   "currency": "USD",
-   "label": "Retail Sales m/m",
-   "time": 1797427800
-  },
-  {
    "currency": "NZD",
    "label": "GDP q/q",
    "time": 1797457500
@@ -675,5 +665,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-16T13:35:31Z"
+ "updated": "2026-12-16T14:30:37Z"
 }
