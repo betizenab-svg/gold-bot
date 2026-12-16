@@ -239,6 +239,10 @@
   [
    1796866800,
    14.65
+  ],
+  [
+   1797427800,
+   15.64
   ]
  ],
  "history": {
@@ -290,6 +294,15 @@
   }
  },
  "last10": [
+  {
+   "closed_at": 1797427800,
+   "code": "#GF83",
+   "direction": "SHORT",
+   "name": "Gold 4-hour system",
+   "result_r": 0.99,
+   "status": "CLOSED_TP2",
+   "symbol": "XAUUSD_H4"
+  },
   {
    "closed_at": 1796866800,
    "code": "#GF82",
@@ -370,25 +383,16 @@
    "result_r": -1.0,
    "status": "CLOSED_SL",
    "symbol": "XAUUSD_H4"
-  },
-  {
-   "closed_at": 1793772000,
-   "code": "#GF73",
-   "direction": "SHORT",
-   "name": "Gold 4-hour system",
-   "result_r": -1.0,
-   "status": "CLOSED_SL",
-   "symbol": "XAUUSD_H4"
   }
  ],
  "last_30_days": {
   "deepest_dip_r": 4.0,
   "flat": 0,
   "losses": 4,
-  "net_r": -1.03,
-  "trades": 7,
-  "win_rate": 42.9,
-  "wins": 3,
+  "net_r": -0.04,
+  "trades": 8,
+  "win_rate": 50.0,
+  "wins": 4,
   "worst_losing_streak": 4
  },
  "markets": {
@@ -441,10 +445,10 @@
    "flat": 0,
    "losses": 7,
    "name": "Gold 4-hour system",
-   "net_r": 1.89,
-   "trades": 16,
-   "win_rate": 56.2,
-   "wins": 9,
+   "net_r": 2.88,
+   "trades": 17,
+   "win_rate": 58.8,
+   "wins": 10,
    "worst_losing_streak": 4
   }
  },
@@ -498,10 +502,10 @@
    "flat": 0,
    "losses": 2,
    "month": "2026-12",
-   "net_r": -2.0,
-   "trades": 2,
-   "win_rate": 0.0,
-   "wins": 0,
+   "net_r": -1.01,
+   "trades": 3,
+   "win_rate": 33.3,
+   "wins": 1,
    "worst_losing_streak": 2
   }
  ],
@@ -577,21 +581,7 @@
    "time": 1797575400
   }
  ],
- "open": [
-  {
-   "code": "#GF83",
-   "direction": "SHORT",
-   "entry": 3697.31,
-   "name": "Gold 4-hour system",
-   "order": "MARKET",
-   "status": "ACTIVE",
-   "stop": 3764.41,
-   "symbol": "XAUUSD_H4",
-   "time": 1797321600,
-   "tp1": 3630.8,
-   "tp2": 3630.8
-  }
- ],
+ "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
    "deepest_dip_r": 1.0,
@@ -617,10 +607,10 @@
    "deepest_dip_r": 2.01,
    "flat": 0,
    "losses": 4,
-   "net_r": -0.04,
-   "trades": 8,
-   "win_rate": 50.0,
-   "wins": 4,
+   "net_r": 0.95,
+   "trades": 9,
+   "win_rate": 55.6,
+   "wins": 5,
    "worst_losing_streak": 2
   },
   "H2_PULLBACK": {
@@ -678,12 +668,12 @@
   "deepest_dip_r": 7.25,
   "flat": 8,
   "losses": 24,
-  "net_r": 14.65,
-  "net_r_after_costs": 12.3,
-  "trades": 60,
-  "win_rate": 46.7,
-  "wins": 28,
+  "net_r": 15.64,
+  "net_r_after_costs": 13.29,
+  "trades": 61,
+  "win_rate": 47.5,
+  "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-16T08:00:32Z"
+ "updated": "2026-12-16T13:35:31Z"
 }
