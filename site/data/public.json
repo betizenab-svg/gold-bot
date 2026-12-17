@@ -515,16 +515,6 @@
  ],
  "news": [
   {
-   "currency": "AUD",
-   "label": "Employment Change",
-   "time": 1797467400
-  },
-  {
-   "currency": "AUD",
-   "label": "Unemployment Rate",
-   "time": 1797467400
-  },
-  {
    "currency": "GBP",
    "label": "Monetary Policy Summary",
    "time": 1797508800
@@ -664,5 +654,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-16T23:15:35Z"
+ "updated": "2026-12-17T01:30:29Z"
 }
