@@ -516,16 +516,6 @@
  "news": [
   {
    "currency": "EUR",
-   "label": "Main Refinancing Rate",
-   "time": 1797513300
-  },
-  {
-   "currency": "EUR",
-   "label": "Monetary Policy Statement",
-   "time": 1797513300
-  },
-  {
-   "currency": "EUR",
    "label": "ECB Press Conference",
    "time": 1797515100
   },
@@ -653,5 +643,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-17T13:00:24Z"
+ "updated": "2026-12-17T14:15:19Z"
 }
