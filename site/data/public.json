@@ -516,16 +516,6 @@
  "news": [
   {
    "currency": "JPY",
-   "label": "BOJ Policy Rate",
-   "time": 1797564600
-  },
-  {
-   "currency": "JPY",
-   "label": "Monetary Policy Statement",
-   "time": 1797564600
-  },
-  {
-   "currency": "JPY",
    "label": "BOJ Press Conference",
    "time": 1797575400
   }
@@ -638,5 +628,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-17T14:45:19Z"
+ "updated": "2026-12-18T04:30:21Z"
 }
