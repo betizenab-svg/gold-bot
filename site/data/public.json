@@ -513,13 +513,7 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [
-  {
-   "currency": "JPY",
-   "label": "BOJ Press Conference",
-   "time": 1797575400
-  }
- ],
+ "news": [],
  "open": [
   {
    "code": "#GF85",
@@ -628,5 +622,5 @@
   "wins": 29,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-18T04:30:21Z"
+ "updated": "2026-12-18T07:30:18Z"
 }
