@@ -517,7 +517,28 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [],
+ "news": [
+  {
+   "currency": "CAD",
+   "label": "GDP m/m",
+   "time": 1798032600
+  },
+  {
+   "currency": "USD",
+   "label": "Core PCE Price Index m/m",
+   "time": 1798032600
+  },
+  {
+   "currency": "USD",
+   "label": "Final GDP q/q",
+   "time": 1798032600
+  },
+  {
+   "currency": "JPY",
+   "label": "BOJ Gov Ueda Speaks",
+   "time": 1798074300
+  }
+ ],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -612,5 +633,5 @@
   "wins": 30,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-19T23:35:15Z"
+ "updated": "2026-12-20T16:02:44Z"
 }
