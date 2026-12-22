@@ -552,6 +552,19 @@
    "time": 1797811200,
    "tp1": 3598.54,
    "tp2": 3598.54
+  },
+  {
+   "code": "#GF87",
+   "direction": "SHORT",
+   "entry": 3610.97,
+   "name": "Gold 4-hour system",
+   "order": "MARKET",
+   "status": "ACTIVE",
+   "stop": 3648.91,
+   "symbol": "XAUUSD_H4",
+   "time": 1797897600,
+   "tp1": 3573.63,
+   "tp2": 3573.63
   }
  ],
  "strategies": {
@@ -647,5 +660,5 @@
   "wins": 30,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-21T04:00:41Z"
+ "updated": "2026-12-22T04:00:30Z"
 }
