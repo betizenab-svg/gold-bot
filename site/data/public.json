@@ -527,21 +527,6 @@
  ],
  "news": [
   {
-   "currency": "CAD",
-   "label": "GDP m/m",
-   "time": 1798032600
-  },
-  {
-   "currency": "USD",
-   "label": "Core PCE Price Index m/m",
-   "time": 1798032600
-  },
-  {
-   "currency": "USD",
-   "label": "Final GDP q/q",
-   "time": 1798032600
-  },
-  {
    "currency": "JPY",
    "label": "BOJ Gov Ueda Speaks",
    "time": 1798074300
@@ -641,5 +626,5 @@
   "wins": 32,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-22T13:05:24Z"
+ "updated": "2026-12-23T14:30:36Z"
 }
