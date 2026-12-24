@@ -525,7 +525,13 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [],
+ "news": [
+  {
+   "currency": "JPY",
+   "label": "BOJ Gov Ueda Speaks",
+   "time": 1798086900
+  }
+ ],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -620,5 +626,5 @@
   "wins": 32,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-24T02:05:17Z"
+ "updated": "2026-12-24T04:15:28Z"
 }
