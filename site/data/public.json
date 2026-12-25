@@ -405,10 +405,10 @@
   "deepest_dip_r": 4.01,
   "flat": 0,
   "losses": 5,
-  "net_r": -0.65,
-  "trades": 10,
-  "win_rate": 50.0,
-  "wins": 5,
+  "net_r": -1.64,
+  "trades": 9,
+  "win_rate": 44.4,
+  "wins": 4,
   "worst_losing_streak": 4
  },
  "markets": {
@@ -620,5 +620,5 @@
   "wins": 32,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-24T05:35:19Z"
+ "updated": "2026-12-25T05:45:19Z"
 }
