@@ -402,14 +402,14 @@
   }
  ],
  "last_30_days": {
-  "deepest_dip_r": 4.01,
+  "deepest_dip_r": 3.01,
   "flat": 0,
-  "losses": 5,
-  "net_r": -1.64,
-  "trades": 9,
-  "win_rate": 44.4,
+  "losses": 4,
+  "net_r": -0.64,
+  "trades": 8,
+  "win_rate": 50.0,
   "wins": 4,
-  "worst_losing_streak": 4
+  "worst_losing_streak": 3
  },
  "markets": {
   "BTCUSD": {
@@ -620,5 +620,5 @@
   "wins": 32,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-25T05:45:19Z"
+ "updated": "2026-12-25T17:55:20Z"
 }
