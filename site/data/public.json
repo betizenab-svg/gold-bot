@@ -537,13 +537,7 @@
    "worst_losing_streak": 2
   }
  ],
- "news": [
-  {
-   "currency": "USD",
-   "label": "FOMC Meeting Minutes",
-   "time": 1798657200
-  }
- ],
+ "news": [],
  "open": [],
  "strategies": {
   "ENGULFING_ZONE": {
@@ -638,5 +632,5 @@
   "wins": 34,
   "worst_losing_streak": 4
  },
- "updated": "2026-12-30T12:30:28Z"
+ "updated": "2026-12-30T20:00:36Z"
 }
