@@ -418,14 +418,14 @@
   }
  ],
  "last_30_days": {
-  "deepest_dip_r": 2.01,
+  "deepest_dip_r": 1.01,
   "flat": 0,
-  "losses": 5,
-  "net_r": 1.1,
-  "trades": 11,
-  "win_rate": 54.5,
+  "losses": 4,
+  "net_r": 2.1,
+  "trades": 10,
+  "win_rate": 60.0,
   "wins": 6,
-  "worst_losing_streak": 2
+  "worst_losing_streak": 1
  },
  "markets": {
   "BTCUSD": {
@@ -647,5 +647,5 @@
   "wins": 34,
   "worst_losing_streak": 4
  },
- "updated": "2027-01-01T20:30:26Z"
+ "updated": "2027-01-02T06:40:25Z"
 }
